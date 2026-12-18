@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shareInterpolator="false"
+    android:zAdjustment="top">
+    <scale
+        android:duration="460"
+        android:fromXScale="1.0"
+        android:fromYScale="1.0"
+        android:interpolator="@interpolator/ios_silk_shrink"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:toXScale="0.12"
+        android:toYScale="0.12" />
+    <alpha
+        android:startOffset="190"
+        android:duration="270"
+        android:fromAlpha="1.0"
+        android:interpolator="@android:interpolator/accelerate_decelerate"
+        android:toAlpha="0.0" />
+</set>

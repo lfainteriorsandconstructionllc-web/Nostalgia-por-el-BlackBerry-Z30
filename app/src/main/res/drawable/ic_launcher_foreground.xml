@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean-room iconic 7-pip geometric BlackBerry emblem (silver-white) -->
+    <!-- Column 1 (2 pips) -->
+    <path
+        android:fillColor="#FFF2F6FA"
+        android:pathData="M31,34 h9 c2.5,0 4.5,2 4.5,4.5 c0,2.5 -2,4.5 -4.5,4.5 h-9 c-1.1,0 -2,-0.9 -2,-2 v-5 c0,-1.1 0.9,-2 2,-2 z" />
+    <path
+        android:fillColor="#FFE2EAF2"
+        android:pathData="M31,47 h9 c2.5,0 4.5,2 4.5,4.5 c0,2.5 -2,4.5 -4.5,4.5 h-9 c-1.1,0 -2,-0.9 -2,-2 v-5 c0,-1.1 0.9,-2 2,-2 z" />
+    <!-- Column 2 (3 pips) -->
+    <path
+        android:fillColor="#FFF7FAFD"
+        android:pathData="M48,38 h9 c2.5,0 4.5,2 4.5,4.5 c0,2.5 -2,4.5 -4.5,4.5 h-9 c-1.1,0 -2,-0.9 -2,-2 v-5 c0,-1.1 0.9,-2 2,-2 z" />
+    <path
+        android:fillColor="#FFEAF0F7"
+        android:pathData="M48,51 h9 c2.5,0 4.5,2 4.5,4.5 c0,2.5 -2,4.5 -4.5,4.5 h-9 c-1.1,0 -2,-0.9 -2,-2 v-5 c0,-1.1 0.9,-2 2,-2 z" />
+    <path
+        android:fillColor="#FFD4DFEC"
+        android:pathData="M48,64 h9 c2.5,0 4.5,2 4.5,4.5 c0,2.5 -2,4.5 -4.5,4.5 h-9 c-1.1,0 -2,-0.9 -2,-2 v-5 c0,-1.1 0.9,-2 2,-2 z" />
+    <!-- Column 3 (2 pips) -->
+    <path
+        android:fillColor="#FFF2F6FA"
+        android:pathData="M65,43 h9 c2.5,0 4.5,2 4.5,4.5 c0,2.5 -2,4.5 -4.5,4.5 h-9 c-1.1,0 -2,-0.9 -2,-2 v-5 c0,-1.1 0.9,-2 2,-2 z" />
+    <path
+        android:fillColor="#FFDCE6F2"
+        android:pathData="M65,56 h9 c2.5,0 4.5,2 4.5,4.5 c0,2.5 -2,4.5 -4.5,4.5 h-9 c-1.1,0 -2,-0.9 -2,-2 v-5 c0,-1.1 0.9,-2 2,-2 z" />
+    <!-- Electric blue BB10 Z30 accent underline -->
+    <path
+        android:fillColor="#FF00A8DF"
+        android:pathData="M40,78 h28 c1.1,0 2,0.9 2,2 c0,1.1 -0.9,2 -2,2 h-28 c-1.1,0 -2,-0.9 -2,-2 c0,-1.1 0.9,-2 2,-2 z" />
+</vector>
